@@ -1,3 +1,9 @@
+picompose-driver-2michat-v2 (0.3.1) trixie; urgency=medium
+
+  * Enable SPI for the LEDs of the HAT (#7)
+
+ -- Florian Asche <github@florian-asche.de>  Mon, 30 Nov 2026 00:59:13 +0000
+
 picompose-driver-2michat-v2 (0.3.0) trixie; urgency=medium
 
   * Bump the minor-and-patch group with 4 updates (#6)
