@@ -1,3 +1,9 @@
+picompose-driver-2michat-v2 (0.3.0) trixie; urgency=medium
+
+  * Bump the minor-and-patch group with 4 updates (#6)
+
+ -- Florian Asche <github@florian-asche.de>  Mon, 30 Nov 2026 00:58:47 +0000
+
 picompose-driver-2michat-v2 (0.2.1) trixie; urgency=medium
 
   * Copy the overlay to the FAT boot partition in the postinst so upgrades work (#5)
