@@ -47,8 +47,9 @@ case "$1" in
         dir="$(overlays_dir)"
         [ -z "$dir" ] || install -m 644 "$OVERLAY" "$dir/respeaker-2mic-v2_0.dtbo"
 
-        # Enable I2C and load the overlay of the ReSpeaker 2-Mics Pi HAT V2.0
+        # Enable I2C and SPI (for the LEDs) and load the overlay of the ReSpeaker 2-Mics Pi HAT V2.0
         enable_boot_param dtparam=i2c_arm
+        enable_boot_param dtparam=spi
         add_boot_line dtoverlay=respeaker-2mic-v2_0
         ;;
 esac
